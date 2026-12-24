@@ -9,7 +9,7 @@ const METRIC_CARD_CLASS =
 
 export function Hero() {
   return (
-    <section className="relative border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 bg-light-surface dark:bg-dark-surface">
+    <section className="relative overflow-hidden border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 bg-light-surface dark:bg-dark-surface">
       {/* Soft ambient botanical glow for glassmorphism depth */}
       <div
         aria-hidden="true"

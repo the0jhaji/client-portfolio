@@ -17,7 +17,7 @@ function App() {
   }, [isDark])
 
   return (
-    <div className="min-h-[1024px] flex flex-col relative overflow-x-hidden">
+    <div className="min-h-[1024px] flex flex-col relative">
       <Header isDark={isDark} onToggleTheme={() => setIsDark((dark) => !dark)} />
 
       <main id="top" className="flex-1">
