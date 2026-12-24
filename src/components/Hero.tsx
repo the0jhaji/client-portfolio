@@ -13,14 +13,14 @@ export function Hero() {
       {/* Soft ambient botanical glow for glassmorphism depth */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-light-primary/10 dark:bg-dark-primary/10 blur-3xl"
+        className="pointer-events-none absolute -top-16 -right-16 w-64 h-64 sm:-top-24 sm:-right-24 sm:w-96 sm:h-96 rounded-full bg-light-primary/10 dark:bg-dark-primary/10 blur-3xl"
       ></div>
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 -left-24 w-80 h-80 rounded-full bg-light-secondary/10 dark:bg-dark-secondary/10 blur-3xl"
+        className="pointer-events-none absolute bottom-0 -left-16 w-56 h-56 sm:-left-24 sm:w-80 sm:h-80 rounded-full bg-light-secondary/10 dark:bg-dark-secondary/10 blur-3xl"
       ></div>
 
-      <div className="relative max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section">
+      <div className="relative max-w-6xl 2xl:max-w-7xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-stretch">
           {/* Identity & Narrative (Glassmorphic Hero Card) */}
           <div className="lg:col-span-7 h-full glass-surface neo-card bg-light-surface-container-low/75 dark:bg-dark-surface-container-low/75 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-lg sm:p-gutter-xl flex flex-col justify-between gap-gutter-lg">

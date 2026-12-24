@@ -36,7 +36,7 @@ export function Header({ isDark, onToggleTheme }: HeaderProps) {
 
   return (
     <header className="sticky top-0 z-30 glass-surface bg-light-surface/75 dark:bg-dark-surface/75 border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60">
-      <div className="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm sm:gap-gutter-md">
+      <div className="site-header-inner max-w-6xl 2xl:max-w-7xl mx-auto px-gutter-md sm:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-xs sm:gap-gutter-md">
         <a
           href="#top"
           className="inline-flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary rounded min-w-0"
@@ -67,7 +67,7 @@ export function Header({ isDark, onToggleTheme }: HeaderProps) {
             type="button"
             aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
             onClick={onToggleTheme}
-            className="group hover-lift-sm neo-card glass-surface inline-flex items-center justify-center w-9 h-9 bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 text-light-on-surface dark:text-dark-on-surface rounded border border-light-outline-variant/60 dark:border-dark-outline-variant/60 hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary"
+            className="tap-icon group hover-lift-sm neo-card glass-surface inline-flex items-center justify-center w-10 h-10 md:w-9 md:h-9 bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 text-light-on-surface dark:text-dark-on-surface rounded border border-light-outline-variant/60 dark:border-dark-outline-variant/60 hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary"
           >
             <span className="material-symbols-outlined text-title-md icon-spin">
               {isDark ? 'light_mode' : 'dark_mode'}
@@ -79,7 +79,7 @@ export function Header({ isDark, onToggleTheme }: HeaderProps) {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Open resume PDF"
-            className="group hover-lift-sm neo-card shrink-0 inline-flex items-center justify-center w-9 h-9 sm:w-auto sm:h-auto gap-gutter-xs sm:gap-gutter-sm px-0 sm:px-gutter-md py-gutter-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary rounded border border-light-primary dark:border-dark-primary hover:bg-light-primary-container dark:hover:bg-dark-primary/80 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus-visible:ring-offset-2"
+            className="group hover-lift-sm neo-card shrink-0 inline-flex items-center justify-center w-10 h-10 sm:w-auto sm:h-auto gap-gutter-xs sm:gap-gutter-sm px-0 sm:px-gutter-md py-gutter-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary rounded border border-light-primary dark:border-dark-primary hover:bg-light-primary-container dark:hover:bg-dark-primary/80 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus-visible:ring-offset-2"
           >
             <span className="material-symbols-outlined text-title-md icon-tilt" aria-hidden="true">
               description
@@ -94,7 +94,7 @@ export function Header({ isDark, onToggleTheme }: HeaderProps) {
             aria-expanded={menuOpen}
             aria-controls="mobile-nav"
             onClick={() => setMenuOpen((open) => !open)}
-            className="group hover-lift-sm neo-card glass-surface md:hidden inline-flex items-center justify-center w-9 h-9 bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 text-light-on-surface dark:text-dark-on-surface rounded border border-light-outline-variant/60 dark:border-dark-outline-variant/60 hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary"
+            className="tap-icon group hover-lift-sm neo-card glass-surface md:hidden inline-flex items-center justify-center w-10 h-10 bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 text-light-on-surface dark:text-dark-on-surface rounded border border-light-outline-variant/60 dark:border-dark-outline-variant/60 hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary"
           >
             <span className="material-symbols-outlined text-title-md" aria-hidden="true">
               {menuOpen ? 'close' : 'menu'}

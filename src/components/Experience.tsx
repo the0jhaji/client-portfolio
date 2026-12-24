@@ -6,7 +6,7 @@ export function Experience() {
       id="experience"
       className="border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 bg-light-surface dark:bg-dark-surface"
     >
-      <div className="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section flex flex-col gap-gutter-lg">
+      <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section flex flex-col gap-gutter-lg">
         <div className="flex flex-col gap-gutter-xs">
           <span className="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">
             BACKGROUND &amp; CREDENTIALS

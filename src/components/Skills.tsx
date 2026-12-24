@@ -25,7 +25,7 @@ export function Skills() {
       id="skills"
       className="border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 bg-light-surface-container-low dark:bg-dark-surface-container-low"
     >
-      <div className="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section flex flex-col gap-gutter-lg">
+      <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section flex flex-col gap-gutter-lg">
         <div className="flex flex-col gap-gutter-xs">
           <span className="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">
             CAPABILITIES

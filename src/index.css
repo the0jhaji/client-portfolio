@@ -68,6 +68,32 @@ html {
   transform-origin: left center;
 }
 
+/* Touch devices: comfortable 44px minimum tap targets */
+@media (hover: none), (pointer: coarse) {
+  a[href],
+  button,
+  input,
+  textarea,
+  select {
+    min-height: 44px;
+  }
+}
+
+/* Touch devices at tablet width and up have room for full 44px icon buttons */
+@media (min-width: 640px) and (hover: none), (min-width: 640px) and (pointer: coarse) {
+  .tap-icon {
+    min-width: 44px;
+  }
+}
+
+/* Short landscape viewports (phones on their side): compact sticky header */
+@media (orientation: landscape) and (max-height: 500px) {
+  .site-header-inner {
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+}
+
 /* Touch devices: visible underline + gentle press feedback instead of hover */
 @media (hover: none) {
   .link-underline::after {
@@ -88,6 +114,14 @@ html {
   .dark .hover-tag:active {
     background-color: #282b28;
     border-color: rgba(161, 210, 175, 0.45);
+  }
+  /* Desktop nav on touch tablets: underline only on press/focus, not on every link */
+  header nav[aria-label='Primary navigation'] .link-underline::after {
+    transform: scaleX(0);
+  }
+  header nav[aria-label='Primary navigation'] .link-underline:active::after,
+  header nav[aria-label='Primary navigation'] .link-underline:focus-visible::after {
+    transform: scaleX(1);
   }
 }
 

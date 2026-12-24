@@ -3,7 +3,7 @@ import { RESUME_URL } from '../constants'
 export function Footer() {
   return (
     <footer className="bg-light-surface-container-low dark:bg-dark-surface-container-low">
-      <div className="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-center sm:text-left">
+      <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-gutter-md sm:px-page-margin py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-center sm:text-left">
         <span className="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
           Sushant Kumar Gupta · AI/ML &amp; Python Developer
         </span>

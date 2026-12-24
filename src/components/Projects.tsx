@@ -154,8 +154,10 @@ const FILTERS: { value: ProjectFilter; label: string }[] = [
 
 const PAGE_SIZE = 2
 
-const ACTION_BUTTON_CLASS =
-  'group hover-lift-sm neo-card inline-flex flex-1 sm:flex-none items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm sm:py-gutter-xs rounded border transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus-visible:ring-offset-2'
+const ACTION_BUTTON_LAYOUT =
+  'inline-flex w-full min-[360px]:w-auto min-[360px]:flex-1 sm:flex-none items-center justify-center gap-gutter-xs whitespace-nowrap px-gutter-md py-gutter-sm sm:py-gutter-xs rounded border'
+
+const ACTION_BUTTON_CLASS = `group hover-lift-sm neo-card ${ACTION_BUTTON_LAYOUT} transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus-visible:ring-offset-2`
 
 const DEMO_BUTTON_CLASS = `${ACTION_BUTTON_CLASS} bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary border-light-primary dark:border-dark-primary hover:bg-light-primary-container dark:hover:bg-dark-primary/80`
 
@@ -264,7 +266,7 @@ function ProjectCard({ project, visible }: ProjectCardProps) {
           </span>
         </button>
 
-        <div className="flex w-full sm:w-auto items-center gap-gutter-sm">
+        <div className="flex w-full flex-col min-[360px]:flex-row items-stretch min-[360px]:items-center gap-gutter-sm sm:w-auto">
           {project.demoUrl ? (
             <a
               href={project.demoUrl}
@@ -282,7 +284,7 @@ function ProjectCard({ project, visible }: ProjectCardProps) {
             <span
               aria-disabled="true"
               title="Live demo coming soon"
-              className="inline-flex flex-1 sm:flex-none items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm sm:py-gutter-xs rounded border border-light-outline-variant/50 dark:border-dark-outline-variant/50 bg-light-surface-container/60 dark:bg-dark-surface-container/60 text-light-on-surface-variant/70 dark:text-dark-on-surface-variant/70 font-label text-label-sm cursor-not-allowed select-none"
+              className={`${ACTION_BUTTON_LAYOUT} border-light-outline-variant/50 dark:border-dark-outline-variant/50 bg-light-surface-container/60 dark:bg-dark-surface-container/60 text-light-on-surface-variant/70 dark:text-dark-on-surface-variant/70 font-label text-label-sm cursor-not-allowed select-none`}
             >
               <span className="material-symbols-outlined text-title-md" aria-hidden="true">
                 hourglass_empty
@@ -330,7 +332,7 @@ export function Projects() {
       id="projects"
       className="relative border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 bg-light-surface-container-low dark:bg-dark-surface-container-low"
     >
-      <div className="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section flex flex-col gap-gutter-lg">
+      <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section flex flex-col gap-gutter-lg">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
           <div className="flex flex-col gap-gutter-xs">
             <span className="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">

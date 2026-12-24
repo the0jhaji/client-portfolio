@@ -6,7 +6,9 @@ const FORM_FEEDBACK_MS = 4000
 const FORM_SUCCESS_MESSAGE = 'Message sent — thank you for reaching out!'
 
 const FIELD_CLASS =
-  'hover-field neo-inset w-full rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant/60 dark:border-dark-outline-variant/60 px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/60 dark:placeholder:text-dark-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-light-primary dark:focus:ring-dark-primary'
+  'hover-field neo-inset w-full rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant/60 dark:border-dark-outline-variant/60 px-gutter-md py-gutter-sm font-body text-base leading-6 text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/60 dark:placeholder:text-dark-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-light-primary dark:focus:ring-dark-primary'
+
+const [EMAIL_LOCAL_PART, EMAIL_DOMAIN] = EMAIL.split('@')
 
 export function Contact() {
   const [copied, setCopied] = useState(false)
@@ -44,7 +46,7 @@ export function Contact() {
       id="contact"
       className="border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 bg-light-surface dark:bg-dark-surface"
     >
-      <div className="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section">
+      <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
           {/* Left Column: Direct Contact Info */}
           <div className="lg:col-span-5 flex flex-col gap-gutter-md">
@@ -74,8 +76,9 @@ export function Contact() {
                       mail
                     </span>
                   </span>
-                  <span className="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface truncate">
-                    {EMAIL}
+                  <span className="font-mono text-mono-sm leading-5 text-light-on-surface dark:text-dark-on-surface text-left [overflow-wrap:anywhere]">
+                    {EMAIL_LOCAL_PART}@<wbr />
+                    {EMAIL_DOMAIN}
                   </span>
                 </div>
                 <span className="font-label text-label-sm text-light-primary dark:text-dark-primary shrink-0">
