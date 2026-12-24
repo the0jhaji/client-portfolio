@@ -6,7 +6,7 @@ export function Experience() {
       id="experience"
       className="border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 bg-light-surface dark:bg-dark-surface"
     >
-      <div className="max-w-6xl mx-auto px-page-margin py-section flex flex-col gap-gutter-lg">
+      <div className="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section flex flex-col gap-gutter-lg">
         <div className="flex flex-col gap-gutter-xs">
           <span className="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">
             BACKGROUND &amp; CREDENTIALS
@@ -18,7 +18,7 @@ export function Experience() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
           {/* Work Experience */}
-          <article className="lg:col-span-7 neo-card glass-surface bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <article className="lg:col-span-7 hover-lift neo-card glass-surface bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-md sm:p-gutter-lg flex flex-col justify-between gap-gutter-md">
             <div className="flex flex-col gap-gutter-md">
               <header className="flex flex-wrap items-start justify-between gap-gutter-sm border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 pb-gutter-md">
                 <div className="flex flex-col gap-gutter-xs">
@@ -54,7 +54,7 @@ export function Experience() {
               {WORK_TECH.map((tech) => (
                 <span
                   key={tech}
-                  className="neo-inset px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                  className="hover-tag neo-inset px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
                 >
                   {tech}
                 </span>
@@ -64,7 +64,7 @@ export function Experience() {
 
           {/* Education, Awards & Certifications */}
           <div className="lg:col-span-5 flex flex-col gap-gutter-md">
-            <article className="neo-card glass-surface bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <article className="hover-lift neo-card glass-surface bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-md sm:p-gutter-lg flex flex-col gap-gutter-xs">
               <div className="flex items-center justify-between gap-gutter-sm">
                 <span className="font-mono text-mono-sm text-light-primary dark:text-dark-primary">
                   EDUCATION
@@ -84,7 +84,7 @@ export function Experience() {
               </p>
             </article>
 
-            <article className="neo-card glass-surface bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <article className="hover-lift neo-card glass-surface bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-md sm:p-gutter-lg flex flex-col gap-gutter-sm">
               <span className="font-mono text-mono-sm text-light-primary dark:text-dark-primary">
                 AWARDS &amp; CERTIFICATIONS
               </span>

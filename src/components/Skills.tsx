@@ -25,7 +25,7 @@ export function Skills() {
       id="skills"
       className="border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 bg-light-surface-container-low dark:bg-dark-surface-container-low"
     >
-      <div className="max-w-6xl mx-auto px-page-margin py-section flex flex-col gap-gutter-lg">
+      <div className="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section flex flex-col gap-gutter-lg">
         <div className="flex flex-col gap-gutter-xs">
           <span className="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">
             CAPABILITIES
@@ -39,7 +39,7 @@ export function Skills() {
           {SKILL_GROUPS.map((group) => (
             <div
               key={group.title}
-              className="neo-card glass-surface bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm"
+              className="hover-lift neo-card glass-surface bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-md sm:p-gutter-lg flex flex-col gap-gutter-sm"
             >
               <h3 className="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">
                 {group.title}

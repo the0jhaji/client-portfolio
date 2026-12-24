@@ -2,10 +2,10 @@ import heroPortrait from '../assets/hero-portrait.png'
 import { GITHUB_URL, LINKEDIN_URL } from '../constants'
 
 const SECONDARY_BUTTON_CLASS =
-  'neo-card glass-surface inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 text-light-on-surface dark:text-dark-on-surface rounded border border-light-outline-variant/60 dark:border-dark-outline-variant/60 hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus-visible:ring-offset-2'
+  'group hover-lift-sm neo-card glass-surface inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 text-light-on-surface dark:text-dark-on-surface rounded border border-light-outline-variant/60 dark:border-dark-outline-variant/60 hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus-visible:ring-offset-2'
 
 const METRIC_CARD_CLASS =
-  'neo-card glass-surface bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-md px-gutter-md py-gutter-md flex items-center gap-gutter-md'
+  'group hover-lift neo-card glass-surface bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-md px-gutter-md py-gutter-md flex items-center gap-gutter-md'
 
 export function Hero() {
   return (
@@ -20,10 +20,10 @@ export function Hero() {
         className="pointer-events-none absolute bottom-0 -left-24 w-80 h-80 rounded-full bg-light-secondary/10 dark:bg-dark-secondary/10 blur-3xl"
       ></div>
 
-      <div className="relative max-w-6xl mx-auto px-page-margin py-section">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+      <div className="relative max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-xl sm:py-section">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-stretch">
           {/* Identity & Narrative (Glassmorphic Hero Card) */}
-          <div className="lg:col-span-7 h-full glass-surface neo-card bg-light-surface-container-low/75 dark:bg-dark-surface-container-low/75 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div className="lg:col-span-7 h-full glass-surface neo-card bg-light-surface-container-low/75 dark:bg-dark-surface-container-low/75 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-lg sm:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
             <div className="flex flex-col gap-gutter-md">
               <div className="flex flex-wrap items-center gap-gutter-sm">
                 <span className="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container border border-light-outline-variant/60 dark:border-dark-outline-variant/60">
@@ -50,23 +50,23 @@ export function Hero() {
               <div className="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
                 <a
                   href="#projects"
-                  className="neo-card inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary rounded border border-light-primary dark:border-dark-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus-visible:ring-offset-2"
+                  className="group hover-lift-sm neo-card inline-flex w-full sm:w-auto items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary rounded border border-light-primary dark:border-dark-primary hover:bg-light-primary-container dark:hover:bg-dark-primary/80 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus-visible:ring-offset-2"
                 >
                   <span className="font-label text-label-lg">Inspect projects</span>
-                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                  <span className="material-symbols-outlined text-title-md icon-nudge-down" aria-hidden="true">
                     arrow_downward
                   </span>
                 </a>
 
                 <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className={SECONDARY_BUTTON_CLASS}>
-                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                  <span className="material-symbols-outlined text-title-md icon-pop" aria-hidden="true">
                     code
                   </span>
                   <span className="font-label text-label-lg">GitHub</span>
                 </a>
 
                 <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className={SECONDARY_BUTTON_CLASS}>
-                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                  <span className="material-symbols-outlined text-title-md icon-pop" aria-hidden="true">
                     person
                   </span>
                   <span className="font-label text-label-lg">LinkedIn</span>
@@ -103,18 +103,18 @@ export function Hero() {
 
           {/* Portrait & Proof Metrics Bento */}
           <div className="lg:col-span-5 flex flex-col gap-gutter-md">
-            <figure className="neo-card glass-surface bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-sm overflow-hidden">
+            <figure className="group hover-lift neo-card glass-surface bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/80 border border-light-outline-variant/60 dark:border-dark-outline-variant/60 rounded-lg p-gutter-sm overflow-hidden">
               <img
                 src={heroPortrait}
                 alt="Portrait of Sushant Kumar Gupta, AI/ML Engineer and Python Developer"
-                className="w-full h-80 sm:h-96 object-cover object-center rounded-md"
+                className="zoom-media w-full h-80 sm:h-96 object-cover object-center rounded-md"
               />
             </figure>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
               <article className={METRIC_CARD_CLASS}>
                 <div className="neo-inset w-11 h-11 rounded-md bg-light-surface-container dark:bg-dark-surface-container flex items-center justify-center shrink-0 text-light-primary dark:text-dark-primary">
-                  <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
+                  <span className="material-symbols-outlined text-title-lg icon-pop" aria-hidden="true">
                     analytics
                   </span>
                 </div>
@@ -133,7 +133,7 @@ export function Hero() {
 
               <article className={METRIC_CARD_CLASS}>
                 <div className="neo-inset w-11 h-11 rounded-md bg-light-surface-container dark:bg-dark-surface-container flex items-center justify-center shrink-0 text-light-secondary dark:text-dark-secondary">
-                  <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
+                  <span className="material-symbols-outlined text-title-lg icon-pop" aria-hidden="true">
                     code_blocks
                   </span>
                 </div>

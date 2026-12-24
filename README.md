@@ -6,11 +6,13 @@ Built with **React**, **Vite** and **Tailwind CSS**.
 ## Features
 
 - **Hero** — identity card with focus areas, portrait, and proof metrics (92.0% ML accuracy, 300+ DSA problems solved)
-- **Engineering Projects** — filterable project cards (`All projects` / `AI & ML` / `Backend Systems`) with expandable architecture drawers
+- **Engineering Projects** — five featured projects (Daytona, Niyama, DevPath, DebtRadar, folio) shown two at a time with a "See more projects" button, filterable cards (`All projects` / `AI & ML` / `Backend Systems`), expandable architecture drawers, and Live Demo / GitHub links
 - **Experience & Education** — work experience at Damodar Valley Corporation, education, awards and certifications
 - **Technical Stack** — four domain skill groups
 - **Contact** — copy-to-clipboard email button and a contact dialog form with inline success feedback
 - **Dark mode** — light/dark theme toggle (class-based Tailwind dark mode)
+- **Hover polish** — lift + shadow on cards and buttons, animated underlines, icon motion, portrait zoom, and tech-pill highlights (disabled on touch devices and with reduced-motion preferences)
+- **Phone-friendly** — fluid paddings, wrapping headers/actions, edge-to-edge buttons, compact header with an icon-only Resume button, and a mobile navigation menu
 
 ## Getting Started
 

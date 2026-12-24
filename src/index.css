@@ -2,6 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+  scroll-padding-top: 88px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 .material-symbols-outlined,
 .material-symbols-rounded,
 .material-symbols-sharp,
@@ -37,4 +48,161 @@
 }
 .dark .neo-inset {
   box-shadow: inset 3px 3px 8px rgba(0, 0, 0, 0.55), inset -2px -2px 6px rgba(161, 210, 175, 0.05);
+}
+
+/* Animated underline for text links (base) */
+.link-underline {
+  position: relative;
+  text-decoration: none;
+}
+.link-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  height: 2px;
+  border-radius: 9999px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+/* Touch devices: visible underline + gentle press feedback instead of hover */
+@media (hover: none) {
+  .link-underline::after {
+    transform: scaleX(1);
+  }
+  .hover-lift:active {
+    transform: scale(0.985);
+    transition: transform 120ms ease-out;
+  }
+  .hover-lift-sm:active {
+    transform: scale(0.96);
+    transition: transform 120ms ease-out;
+  }
+  .hover-tag:active {
+    background-color: #e7e9e4;
+    border-color: rgba(20, 66, 41, 0.35);
+  }
+  .dark .hover-tag:active {
+    background-color: #282b28;
+    border-color: rgba(161, 210, 175, 0.45);
+  }
+}
+
+/* ---------- Hover & motion polish (only on hover-capable devices) ---------- */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  /* Cards & buttons that lift on hover */
+  .hover-lift,
+  .hover-lift-sm {
+    transition:
+      transform 200ms cubic-bezier(0.2, 0, 0, 1),
+      box-shadow 200ms cubic-bezier(0.2, 0, 0, 1),
+      border-color 200ms ease-out,
+      background-color 200ms ease-out,
+      color 200ms ease-out;
+  }
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    border-color: rgba(20, 66, 41, 0.35);
+  }
+  .hover-lift-sm:hover {
+    transform: translateY(-2px);
+    border-color: rgba(20, 66, 41, 0.4);
+  }
+  .hover-lift:active,
+  .hover-lift-sm:active {
+    transform: translateY(0);
+  }
+  .dark .hover-lift:hover,
+  .dark .hover-lift-sm:hover {
+    border-color: rgba(161, 210, 175, 0.45);
+  }
+  .neo-card.hover-lift:hover {
+    box-shadow: 10px 14px 28px rgba(20, 66, 41, 0.14), -8px -8px 18px rgba(255, 255, 255, 0.95);
+  }
+  .neo-card.hover-lift-sm:hover {
+    box-shadow: 6px 10px 20px rgba(20, 66, 41, 0.16), -6px -6px 14px rgba(255, 255, 255, 0.95);
+  }
+  .dark .neo-card.hover-lift:hover {
+    box-shadow: 10px 14px 30px rgba(0, 0, 0, 0.65), -4px -4px 14px rgba(161, 210, 175, 0.14);
+  }
+  .dark .neo-card.hover-lift-sm:hover {
+    box-shadow: 6px 10px 22px rgba(0, 0, 0, 0.65), -4px -4px 14px rgba(161, 210, 175, 0.16);
+  }
+
+  /* Animated underline for text links */
+  .link-underline::after {
+    transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+  }
+  .link-underline:hover::after,
+  .link-underline:focus-visible::after {
+    transform: scaleX(1);
+  }
+
+  /* Tech-stack pills */
+  .hover-tag {
+    transition:
+      transform 150ms ease-out,
+      background-color 150ms ease-out,
+      border-color 150ms ease-out,
+      color 150ms ease-out;
+  }
+  .hover-tag:hover {
+    transform: translateY(-1px);
+    background-color: #e7e9e4;
+    border-color: rgba(20, 66, 41, 0.35);
+    color: #1a1c1a;
+  }
+  .dark .hover-tag:hover {
+    background-color: #282b28;
+    border-color: rgba(161, 210, 175, 0.45);
+    color: #e2e3df;
+  }
+
+  /* Form fields */
+  .hover-field {
+    transition:
+      border-color 150ms ease-out,
+      box-shadow 150ms ease-out;
+  }
+  .hover-field:hover {
+    border-color: rgba(20, 66, 41, 0.4);
+  }
+  .dark .hover-field:hover {
+    border-color: rgba(161, 210, 175, 0.5);
+  }
+
+  /* Icon motion driven by a parent .group hover */
+  .icon-pop,
+  .icon-spin,
+  .icon-tilt,
+  .icon-nudge-down,
+  .icon-nudge-right,
+  .icon-nudge-ur,
+  .zoom-media {
+    transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+  }
+  .group:hover .icon-pop {
+    transform: scale(1.15);
+  }
+  .group:hover .icon-spin {
+    transform: rotate(30deg);
+  }
+  .group:hover .icon-tilt {
+    transform: rotate(-8deg) scale(1.06);
+  }
+  .group:hover .icon-nudge-down {
+    transform: translateY(3px);
+  }
+  .group:hover .icon-nudge-right {
+    transform: translateX(3px);
+  }
+  .group:hover .icon-nudge-ur {
+    transform: translate(2px, -2px);
+  }
+  .group:hover .zoom-media {
+    transform: scale(1.045);
+  }
 }
